@@ -1,0 +1,23 @@
+{
+  "name": "l4uzp.github.io",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/l4uZP/l4uZP.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/l4uZP/l4uZP.github.io/issues"
+  },
+  "homepage": "https://github.com/l4uZP/l4uZP.github.io#readme",
+  "devDependencies": {
+    "tailwindcss": "^4.0.12"
+  }
+}
