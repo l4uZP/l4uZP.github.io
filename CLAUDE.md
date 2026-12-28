@@ -1,0 +1,42 @@
+# CLAUDE.md
+
+Guía para Claude Code al trabajar en este repositorio.
+
+## Qué es
+
+Sitio personal publicado en GitHub Pages (`l4uZP.github.io`), generado con Jekyll. El proyecto está recién iniciado: casi todo es todavía el esqueleto que crea `jekyll new` (tema `minima`, post de bienvenida, `_config.yml` con valores de ejemplo).
+
+## Comandos
+
+```bash
+bundle install                          # dependencias Ruby
+bundle exec jekyll serve                # servidor local en http://localhost:4000
+bundle exec jekyll serve --livereload   # igual, con recarga automática
+bundle exec jekyll build                # genera el sitio en _site/
+npm install                             # dependencias Node (solo tailwindcss)
+```
+
+`_config.yml` no se recarga con `jekyll serve`: hay que reiniciar el servidor tras modificarlo.
+
+No hay tests, linter ni scripts de npm definidos.
+
+## Estructura
+
+- `_config.yml`: configuración del sitio. `title`, `email`, `description`, `url` y los usuarios de redes siguen con los valores de ejemplo.
+- `index.markdown` (layout `home`), `about.markdown` (layout `page`), `404.html`: páginas.
+- `_posts/`: entradas, con nombre `AAAA-MM-DD-titulo.markdown` y front matter.
+- `_includes/`: vacío por ahora. Los layouts e includes vienen de la gema `minima`; para sobrescribir uno, se copia aquí (o en `_layouts/`) con el mismo nombre.
+- `_site/`, `.jekyll-cache/`, `node_modules/`: generados, ignorados por git. No editar.
+
+## Estado y puntos a tener en cuenta
+
+- **Tailwind sin integrar.** `tailwindcss` v4 está en `devDependencies`, pero no hay CSS de entrada, ni script de build, ni está conectado a Jekyll. En v4 el CLI vive en el paquete aparte `@tailwindcss/cli` (o se usa vía `@tailwindcss/postcss`), que no está instalado.
+- **`node_modules/` no está excluido en Jekyll.** El bloque `exclude:` de `_config.yml` está comentado; al integrar Tailwind conviene definirlo para excluir `node_modules/`, `package.json` y `package-lock.json`.
+- **Despliegue.** El `Gemfile` usa Jekyll `~> 4.4.1`, no la gema `github-pages`. El build clásico de GitHub Pages usa Jekyll 3.x, y no hay ningún workflow en `.github/`. Para publicar con Jekyll 4 (y con Tailwind) hará falta un workflow de GitHub Actions.
+- Entorno de desarrollo: Windows. El `Gemfile` ya incluye `tzinfo-data` y `wdm` para esa plataforma.
+
+## Git
+
+- **Los commits son solo del usuario.** No añadir `Co-Authored-By: Claude`, ni "Generated with Claude Code", ni ninguna otra atribución a Claude o Anthropic en mensajes de commit, descripciones de PR o cualquier otro texto publicado.
+- Mensajes de commit en inglés, cortos y en imperativo, como los existentes (`Add tailwindcss and ignore node_modules`).
+- Se trabaja directamente sobre `main`.
