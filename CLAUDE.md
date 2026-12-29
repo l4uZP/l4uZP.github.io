@@ -31,7 +31,7 @@ No hay tests, linter ni scripts de npm definidos.
 ## Estado y puntos a tener en cuenta
 
 - **Tailwind sin integrar.** `tailwindcss` v4 está en `devDependencies`, pero no hay CSS de entrada, ni script de build, ni está conectado a Jekyll. En v4 el CLI vive en el paquete aparte `@tailwindcss/cli` (o se usa vía `@tailwindcss/postcss`), que no está instalado.
-- **`node_modules/` no está excluido en Jekyll.** El bloque `exclude:` de `_config.yml` está comentado; al integrar Tailwind conviene definirlo para excluir `node_modules/`, `package.json` y `package-lock.json`.
+- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/` y `CLAUDE.md`. Al integrar Tailwind hay que añadir ahí el CSS de entrada.
 - **Despliegue.** El `Gemfile` usa Jekyll `~> 4.4.1`, no la gema `github-pages`. El build clásico de GitHub Pages usa Jekyll 3.x, y no hay ningún workflow en `.github/`. Para publicar con Jekyll 4 (y con Tailwind) hará falta un workflow de GitHub Actions.
 - Entorno de desarrollo: Windows. El `Gemfile` ya incluye `tzinfo-data` y `wdm` para esa plataforma.
 
