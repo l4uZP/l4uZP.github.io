@@ -38,5 +38,11 @@ No hay tests, linter ni scripts de npm definidos.
 ## Git
 
 - **Los commits son solo del usuario.** No añadir `Co-Authored-By: Claude`, ni "Generated with Claude Code", ni ninguna otra atribución a Claude o Anthropic en mensajes de commit, descripciones de PR o cualquier otro texto publicado.
-- Mensajes de commit en inglés, cortos y en imperativo, como los existentes (`Add tailwindcss and ignore node_modules`).
+- **Conventional Commits.** Formato `<tipo>(<ámbito opcional>): <descripción>`, en inglés, en imperativo, en minúscula y sin punto final. Ejemplo: `fix(config): exclude npm files from jekyll build`.
+  - Tipos: `feat` (funcionalidad o contenido nuevo), `fix` (corrección), `docs` (documentación), `style` (formato, sin cambio de comportamiento), `refactor`, `chore` (dependencias, mantenimiento), `ci` (workflows), `build` (sistema de build).
+  - Los commits anteriores a esta regla no la siguen; no se reescriben.
+- **Cada commit va ligado a un issue.** El mensaje termina con un pie que lo referencia:
+  - `Refs #N` si el commit avanza el issue pero no lo completa.
+  - `Closes #N` si lo completa (GitHub lo cierra al llegar a `main`).
+  - Si no existe un issue para el cambio, se crea antes de hacer el commit.
 - Se trabaja directamente sobre `main`.
