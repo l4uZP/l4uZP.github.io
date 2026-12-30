@@ -53,3 +53,4 @@ exclude:
   - package-lock.json
   - vendor/
   - CLAUDE.md
+  - README.md
