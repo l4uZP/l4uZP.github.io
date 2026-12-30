@@ -18,6 +18,6 @@
   },
   "homepage": "https://github.com/l4uZP/l4uZP.github.io#readme",
   "devDependencies": {
-    "tailwindcss": "^4.0.12"
+    "tailwindcss": "^4.3.5"
   }
 }
