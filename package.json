@@ -1,17 +1,13 @@
 {
   "name": "l4uzp.github.io",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "description": "Sitio personal y CV web de Laura Zambrano",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/l4uZP/l4uZP.github.io.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Laura Zambrano",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/l4uZP/l4uZP.github.io/issues"

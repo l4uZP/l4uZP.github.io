@@ -7,33 +7,48 @@ Sitio personal hecho con [Jekyll](https://jekyllrb.com/) y publicado en GitHub P
 | Herramienta | Para qué se usa |
 |---|---|
 | Git | Control de versiones |
-| Ruby 3.4 con DevKit | Ejecutar Jekyll. El DevKit compila las gemas nativas en Windows |
+| Ruby 3.4 con DevKit (incluye Bundler) | Ejecutar Jekyll. El DevKit compila las gemas nativas en Windows |
 | Node.js LTS (incluye npm) | Instalar Tailwind CSS |
-| GitHub CLI (`gh`), opcional | Gestionar issues y pull requests desde la terminal |
+| GitHub CLI (`gh`) | Gestionar issues y pull requests desde la terminal. Opcional si usas la web de GitHub |
+| Visual Studio Code, opcional | Editor |
+
+Ruby debe ser 3.4, la misma versión que usa el despliegue en `.github/workflows/pages.yml`. No hace falta instalar Jekyll ni Tailwind por separado: se instalan con las dependencias del proyecto.
 
 ## Preparar un equipo con Windows
 
-1. Instala las herramientas desde PowerShell:
+Completa todos los pasos antes de empezar a desarrollar.
+
+1. Comprueba qué falta. Este comando, en PowerShell, muestra `OK` o `FALTA` para cada herramienta:
 
    ```powershell
-   winget install Git.Git
-   winget install RubyInstallerTeam.RubyWithDevKit.3.4
-   winget install OpenJS.NodeJS.LTS
-   winget install GitHub.cli
+   foreach ($c in 'git','ruby','bundle','node','npm','gh') {
+     if (Get-Command $c -ErrorAction SilentlyContinue) { "OK     $c" } else { "FALTA  $c" }
+   }
    ```
 
-2. Cierra todas las ventanas de la terminal y del editor y vuelve a abrirlas, para que reconozcan los programas nuevos.
-
-3. Comprueba la instalación:
+2. Instala solo lo que falte:
 
    ```powershell
-   ruby -v
-   bundle -v
-   node -v
-   npm -v
+   winget install -e --id Git.Git
+   winget install -e --id RubyInstallerTeam.RubyWithDevKit.3.4
+   winget install -e --id OpenJS.NodeJS.LTS
+   winget install -e --id GitHub.cli
+   winget install -e --id Microsoft.VisualStudioCode
    ```
 
-4. Clona el repositorio e instala las dependencias:
+3. Cierra todas las ventanas de la terminal y del editor y vuelve a abrirlas, para que reconozcan los programas nuevos. Repite el comando del paso 1: todo debe salir `OK`. Comprueba también que `ruby -v` muestra la versión 3.4.
+
+4. Configura Git, si es un equipo nuevo, e inicia sesión en GitHub:
+
+   ```powershell
+   git config --global user.name "Tu nombre"
+   git config --global user.email "tu-correo@ejemplo.com"
+   gh auth login
+   ```
+
+   El correo queda visible en los commits. Para no mostrar el tuyo, usa la dirección `noreply` que ofrece GitHub en Settings → Emails.
+
+5. Clona el repositorio, si aún no lo tienes, e instala las dependencias desde su carpeta:
 
    ```powershell
    git clone https://github.com/l4uZP/l4uZP.github.io.git
@@ -41,6 +56,20 @@ Sitio personal hecho con [Jekyll](https://jekyllrb.com/) y publicado en GitHub P
    bundle install
    npm install
    ```
+
+   `Gemfile.lock` debe incluir `x64-mingw-ucrt` (Windows) y `x86_64-linux` (GitHub Actions) en `PLATFORMS`. Si `bundle install` quita alguna, el despliegue puede fallar. Para volver a añadir Linux:
+
+   ```powershell
+   bundle lock --add-platform x86_64-linux
+   ```
+
+6. Comprueba que el sitio se genera sin errores:
+
+   ```powershell
+   bundle exec jekyll build
+   ```
+
+   Si termina con `done`, el entorno está listo.
 
 ## Ver el sitio en local
 
@@ -58,7 +87,7 @@ Los cambios en `_config.yml` no se recargan solos: hay que reiniciar el servidor
 |---|---|
 | `_config.yml` | Configuración del sitio |
 | `index.markdown`, `about.markdown`, `404.html` | Páginas |
-| `_posts/` | Entradas, con nombre `AAAA-MM-DD-titulo.markdown` |
+| `_posts/` | Entradas, con nombre `AAAA-MM-DD-titulo.markdown`. Se crea al añadir la primera |
 | `_site/` | Sitio generado. No se edita ni se sube a git |
 
 ## Publicar un cambio
