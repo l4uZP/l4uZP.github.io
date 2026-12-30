@@ -4,3 +4,7 @@
 
 layout: home
 ---
+
+Hola, soy Laura Zambrano, desarrolladora de software Full Stack con enfoque en backend, automatización y prácticas DevOps.
+
+[Más sobre mí](/about/)

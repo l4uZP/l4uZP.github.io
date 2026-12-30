@@ -4,7 +4,7 @@ Guía para Claude Code al trabajar en este repositorio.
 
 ## Qué es
 
-Sitio personal publicado en GitHub Pages (`l4uZP.github.io`), generado con Jekyll. El proyecto está recién iniciado: casi todo es todavía el esqueleto que crea `jekyll new` (tema `minima`, post de bienvenida, `_config.yml` con valores de ejemplo).
+Sitio personal publicado en GitHub Pages (`l4uZP.github.io`), generado con Jekyll. El proyecto está recién iniciado: usa todavía el tema `minima` que trae `jekyll new`, con los datos propios ya configurados.
 
 ## Comandos
 
@@ -22,16 +22,17 @@ No hay tests, linter ni scripts de npm definidos.
 
 ## Estructura
 
-- `_config.yml`: configuración del sitio. `title`, `email`, `description`, `url` y los usuarios de redes siguen con los valores de ejemplo.
+- `_config.yml`: configuración del sitio. No define `email` a propósito: `minima` lo publicaría en el pie de todas las páginas.
 - `index.markdown` (layout `home`), `about.markdown` (layout `page`), `404.html`: páginas.
-- `_posts/`: entradas, con nombre `AAAA-MM-DD-titulo.markdown` y front matter.
+- `_posts/`: entradas, con nombre `AAAA-MM-DD-titulo.markdown` y front matter. No existe por ahora: no hay entradas.
+- `docs/`: documentos personales, ignorados por git y fuera del build. No publicarlos: el CV contiene teléfonos propios y de terceros.
 - `_includes/`: vacío por ahora. Los layouts e includes vienen de la gema `minima`; para sobrescribir uno, se copia aquí (o en `_layouts/`) con el mismo nombre.
 - `_site/`, `.jekyll-cache/`, `node_modules/`: generados, ignorados por git. No editar.
 
 ## Estado y puntos a tener en cuenta
 
 - **Tailwind sin integrar.** `tailwindcss` v4 está en `devDependencies`, pero no hay CSS de entrada, ni script de build, ni está conectado a Jekyll. En v4 el CLI vive en el paquete aparte `@tailwindcss/cli` (o se usa vía `@tailwindcss/postcss`), que no está instalado.
-- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/` y `CLAUDE.md`. Al integrar Tailwind hay que añadir ahí el CSS de entrada.
+- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/`, `CLAUDE.md`, `README.md` y `docs/`. Al integrar Tailwind hay que añadir ahí el CSS de entrada.
 - **Despliegue.** `.github/workflows/pages.yml` construye el sitio con Jekyll 4 (Ruby 3.4) y lo publica en GitHub Pages en cada push a `main`; también se puede lanzar a mano desde la pestaña Actions. Requiere que en Settings → Pages la fuente sea "GitHub Actions". Todavía no instala Node ni compila CSS: esos pasos se añaden al integrar Tailwind.
 - Entorno de desarrollo: Windows. El `Gemfile` ya incluye `tzinfo-data` y `wdm` para esa plataforma.
 

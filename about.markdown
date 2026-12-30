@@ -1,18 +1,11 @@
 ---
 layout: page
-title: About
+title: Sobre mí
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Soy Laura Zambrano, desarrolladora de software Full Stack con enfoque en backend, automatización y prácticas DevOps.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+Desarrollo aplicaciones empresariales con .NET, Angular y Oracle, y diseño y mantengo pipelines de CI/CD con Jenkins, GitLab CI/CD y GitHub Actions. También tengo experiencia con Docker, Ansible y servidores Linux y Windows.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+Puedes ver mi código en [GitHub](https://github.com/l4uZP).
