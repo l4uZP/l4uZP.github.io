@@ -28,7 +28,6 @@ url: "https://l4uzp.github.io" # the base hostname & protocol for your site
 github_username: l4uZP
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-feed
 

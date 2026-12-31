@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title | escape }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    {% feed_meta %}
+  </head>
+  <body class="mx-auto flex min-h-dvh max-w-3xl flex-col bg-bg px-4 text-lg leading-relaxed text-ink">
+    <header class="flex flex-wrap items-center justify-between gap-x-6 border-b-2 border-ink py-2">
+      <a class="inline-flex min-h-11 items-center font-black hover:text-accent" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      <nav aria-label="Principal">
+        <a class="inline-flex min-h-11 items-center hover:text-accent" href="{{ '/about/' | relative_url }}">Sobre mí</a>
+      </nav>
+    </header>
+    <main class="flex-1 py-10">
+      {{ content }}
+    </main>
+    <footer class="border-t border-ink py-4 text-base">
+      <a class="inline-flex min-h-11 items-center underline underline-offset-4 hover:text-accent" href="https://github.com/{{ site.github_username }}">GitHub</a>
+    </footer>
+  </body>
+</html>

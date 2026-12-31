@@ -6,3 +6,5 @@ vendor
 
 node_modules
 docs
+# CSS generado por Tailwind
+assets/css/main.css
