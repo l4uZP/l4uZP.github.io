@@ -94,6 +94,11 @@
     margin-top: 0.5rem;
   }
 
+  .prose-post a[target="_blank"]::after {
+    content: "\2009\2197";
+    content: "\2009\2197" / " (se abre en otra pestaña)";
+  }
+
   .prose-post figure {
     margin-block: 2.5rem;
   }

@@ -12,7 +12,8 @@ layout: default
     </p>
   </header>
   <div class="content prose-post">
-    {{ content }}
+    {%- comment -%} Los enlaces externos se abren en otra pestaña. {%- endcomment -%}
+    {{ content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' }}
   </div>
 </article>
 <p class="mt-12 border-t border-ink pt-4">
