@@ -66,6 +66,7 @@ Completa todos los pasos antes de empezar a desarrollar.
 6. Comprueba que el sitio se genera sin errores:
 
    ```powershell
+   npm run build:css
    bundle exec jekyll build
    ```
 
@@ -73,11 +74,19 @@ Completa todos los pasos antes de empezar a desarrollar.
 
 ## Ver el sitio en local
 
+Hacen falta dos terminales. En la primera, Tailwind recompila el CSS cuando cambian los estilos o las clases:
+
+```powershell
+npm run watch:css
+```
+
+En la segunda, Jekyll sirve el sitio:
+
 ```powershell
 bundle exec jekyll serve --livereload
 ```
 
-Abre <http://localhost:4000>. Para detener el servidor, pulsa `Ctrl + C`.
+Abre <http://localhost:4000>. Para detener cada proceso, pulsa `Ctrl + C` en su terminal.
 
 Los cambios en `_config.yml` no se recargan solos: hay que reiniciar el servidor.
 
@@ -87,6 +96,9 @@ Los cambios en `_config.yml` no se recargan solos: hay que reiniciar el servidor
 |---|---|
 | `_config.yml` | Configuración del sitio |
 | `index.markdown`, `about.markdown`, `404.html` | Páginas |
+| `_layouts/` | Plantillas HTML |
+| `_css/main.css` | Estilos y configuración de Tailwind |
+| `assets/css/main.css` | CSS generado. No se edita ni se sube a git |
 | `_posts/` | Entradas, con nombre `AAAA-MM-DD-titulo.markdown`. Se crea al añadir la primera |
 | `_site/` | Sitio generado. No se edita ni se sube a git |
 
@@ -118,5 +130,6 @@ La rama `main` está protegida: los cambios entran mediante pull request.
 ## Problemas frecuentes
 
 - **`ruby`, `node` o `gh` no se reconocen:** cierra y vuelve a abrir la terminal y el editor.
-- **PowerShell bloquea `npm` porque la ejecución de scripts está deshabilitada:** usa `npm.cmd install`.
+- **PowerShell bloquea `npm` porque la ejecución de scripts está deshabilitada:** usa `npm.cmd` en lugar de `npm`.
+- **La página sale sin estilos:** falta generar el CSS con `npm run build:css`.
 - **`bundle install` falla al compilar una gema:** ejecuta `ridk install`, elige la opción 3 (MSYS2 y MINGW) y repite `bundle install`.

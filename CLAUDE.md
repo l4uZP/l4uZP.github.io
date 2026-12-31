@@ -4,7 +4,7 @@ Guía para Claude Code al trabajar en este repositorio.
 
 ## Qué es
 
-Sitio personal publicado en GitHub Pages (`l4uZP.github.io`), generado con Jekyll. El proyecto está recién iniciado: usa todavía el tema `minima` que trae `jekyll new`, con los datos propios ya configurados.
+Sitio personal publicado en GitHub Pages (`l4uZP.github.io`), generado con Jekyll. Usa layouts propios y Tailwind CSS v4, sin tema. El diseño de `design/design.md` está pendiente de implementar (#7): los estilos actuales son una base mínima.
 
 ## Comandos
 
@@ -13,28 +13,33 @@ bundle install                          # dependencias Ruby
 bundle exec jekyll serve                # servidor local en http://localhost:4000
 bundle exec jekyll serve --livereload   # igual, con recarga automática
 bundle exec jekyll build                # genera el sitio en _site/
-npm install                             # dependencias Node (solo tailwindcss)
+npm install                             # dependencias Node (Tailwind y su CLI)
+npm run build:css                       # compila el CSS, minificado
+npm run watch:css                       # recompila al cambiar estilos o clases
 ```
+
+En desarrollo se ejecutan en paralelo `npm run watch:css` y `jekyll serve`. Para un build completo, el CSS va antes que Jekyll, que lo copia a `_site/`.
 
 `_config.yml` no se recarga con `jekyll serve`: hay que reiniciar el servidor tras modificarlo.
 
-No hay tests, linter ni scripts de npm definidos.
+No hay tests ni linter.
 
 ## Estructura
 
-- `_config.yml`: configuración del sitio. No define `email` a propósito: `minima` lo publicaría en el pie de todas las páginas.
+- `_config.yml`: configuración del sitio. No define `email` a propósito: `jekyll-feed` y otros plugins podrían publicarlo.
 - `index.markdown` (layout `home`), `about.markdown` (layout `page`), `404.html`: páginas.
 - `_posts/`: entradas, con nombre `AAAA-MM-DD-titulo.markdown` y front matter. No existe por ahora: no hay entradas.
 - `docs/`: documentos personales, ignorados por git y fuera del build. No publicarlos: el CV contiene teléfonos propios y de terceros.
 - `design/`: documento de diseño (`design.md`) y boceto de la portada. Es la referencia visual para implementar el sitio; en git, pero fuera del build.
-- `_includes/`: vacío por ahora. Los layouts e includes vienen de la gema `minima`; para sobrescribir uno, se copia aquí (o en `_layouts/`) con el mismo nombre.
+- `_layouts/`: `default` (base), `home` y `page`. Todavía no hay layout para entradas.
+- `_css/main.css`: entrada de Tailwind, con la paleta y los archivos que se escanean (`@source`). Si se añaden carpetas con clases, hay que incluirlas ahí.
+- `assets/css/main.css`: CSS generado, ignorado por git. No editar.
 - `_site/`, `.jekyll-cache/`, `node_modules/`: generados, ignorados por git. No editar.
 
 ## Estado y puntos a tener en cuenta
 
-- **Tailwind sin integrar.** `tailwindcss` v4 está en `devDependencies`, pero no hay CSS de entrada, ni script de build, ni está conectado a Jekyll. En v4 el CLI vive en el paquete aparte `@tailwindcss/cli` (o se usa vía `@tailwindcss/postcss`), que no está instalado.
-- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/`, `CLAUDE.md`, `README.md`, `docs/` y `design/`. Al integrar Tailwind hay que añadir ahí el CSS de entrada.
-- **Despliegue.** `.github/workflows/pages.yml` construye el sitio con Jekyll 4 (Ruby 3.4) y lo publica en GitHub Pages en cada push a `main`; también se puede lanzar a mano desde la pestaña Actions. Requiere que en Settings → Pages la fuente sea "GitHub Actions". Todavía no instala Node ni compila CSS: esos pasos se añaden al integrar Tailwind.
+- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/`, `CLAUDE.md`, `README.md`, `docs/` y `design/`. `_css/` no hace falta: Jekyll ignora las carpetas que empiezan por `_`.
+- **Despliegue.** `.github/workflows/pages.yml` construye el sitio con Tailwind y Jekyll 4 (Ruby 3.4) y lo publica en GitHub Pages en cada push a `main`; también se puede lanzar a mano desde la pestaña Actions. Requiere que en Settings → Pages la fuente sea "GitHub Actions". Compila el CSS con Node antes de ejecutar Jekyll.
 - Entorno de desarrollo: Windows. El `Gemfile` ya incluye `tzinfo-data` y `wdm` para esa plataforma.
 
 ## Git
@@ -47,4 +52,4 @@ No hay tests, linter ni scripts de npm definidos.
   - `Refs #N` si el commit avanza el issue pero no lo completa.
   - `Closes #N` si lo completa (GitHub lo cierra al llegar a `main`).
   - Si no existe un issue para el cambio, se crea antes de hacer el commit.
-- Se trabaja directamente sobre `main`.
+- `main` está protegida: los cambios entran por pull request, desde una rama propia.

@@ -1,0 +1,53 @@
+/* Entrada de Tailwind. Se compila a assets/css/main.css con `npm run build:css`. */
+@import "tailwindcss" source(none);
+
+@source "../_includes";
+@source "../_layouts";
+@source "../_posts";
+@source "../*.{html,markdown,md}";
+@source not "../{CLAUDE,README}.md";
+
+/* Paleta "noche y rosa", definida en design/design.md. */
+:root {
+  color-scheme: light dark;
+  --bg: #eff2f9;
+  --ink: #15203c;
+  --accent: #a32a60;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10182b;
+    --ink: #e9edf7;
+    --accent: #f4a6c4;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-accent: var(--accent);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+  }
+}
+
+/* Contenido escrito en Markdown, donde no se pueden poner clases. */
+@layer components {
+  .content > * + * {
+    margin-top: 1rem;
+  }
+
+  .content a {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .content a:hover {
+    color: var(--accent);
+  }
+}
