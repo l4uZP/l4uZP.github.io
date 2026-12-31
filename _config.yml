@@ -53,3 +53,4 @@ exclude:
   - CLAUDE.md
   - README.md
   - docs/
+  - design/

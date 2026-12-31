@@ -26,13 +26,14 @@ No hay tests, linter ni scripts de npm definidos.
 - `index.markdown` (layout `home`), `about.markdown` (layout `page`), `404.html`: páginas.
 - `_posts/`: entradas, con nombre `AAAA-MM-DD-titulo.markdown` y front matter. No existe por ahora: no hay entradas.
 - `docs/`: documentos personales, ignorados por git y fuera del build. No publicarlos: el CV contiene teléfonos propios y de terceros.
+- `design/`: documento de diseño (`design.md`) y boceto de la portada. Es la referencia visual para implementar el sitio; en git, pero fuera del build.
 - `_includes/`: vacío por ahora. Los layouts e includes vienen de la gema `minima`; para sobrescribir uno, se copia aquí (o en `_layouts/`) con el mismo nombre.
 - `_site/`, `.jekyll-cache/`, `node_modules/`: generados, ignorados por git. No editar.
 
 ## Estado y puntos a tener en cuenta
 
 - **Tailwind sin integrar.** `tailwindcss` v4 está en `devDependencies`, pero no hay CSS de entrada, ni script de build, ni está conectado a Jekyll. En v4 el CLI vive en el paquete aparte `@tailwindcss/cli` (o se usa vía `@tailwindcss/postcss`), que no está instalado.
-- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/`, `CLAUDE.md`, `README.md` y `docs/`. Al integrar Tailwind hay que añadir ahí el CSS de entrada.
+- **Exclusiones de Jekyll.** El bloque `exclude:` de `_config.yml` deja fuera del build `node_modules/`, `package.json`, `package-lock.json`, `Gemfile`, `Gemfile.lock`, `vendor/`, `CLAUDE.md`, `README.md`, `docs/` y `design/`. Al integrar Tailwind hay que añadir ahí el CSS de entrada.
 - **Despliegue.** `.github/workflows/pages.yml` construye el sitio con Jekyll 4 (Ruby 3.4) y lo publica en GitHub Pages en cada push a `main`; también se puede lanzar a mano desde la pestaña Actions. Requiere que en Settings → Pages la fuente sea "GitHub Actions". Todavía no instala Node ni compila CSS: esos pasos se añaden al integrar Tailwind.
 - Entorno de desarrollo: Windows. El `Gemfile` ya incluye `tzinfo-data` y `wdm` para esa plataforma.
 
