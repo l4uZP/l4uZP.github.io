@@ -2,12 +2,12 @@
 title: "Ataque al Registro Civil: lo que se sabe, lo que no y qué hacer mientras tanto"
 date: 2026-12-30
 lang: es
-description: "El 26 de diciembre de 2026 atacaron los sistemas del Registro Civil de Ecuador. Ordeno lo confirmado, lo que solo se afirma y lo que nadie sabe, y propongo qué hacer mientras no haya respuestas."
+description: "El 26 de diciembre de 2026 atacaron los sistemas del Registro Civil de Ecuador. Todavía no está claro si se filtraron datos personales, pero ya puedes tomar medidas para protegerte."
 categories: [seguridad]
 tags: [privacidad, seguridad, datos-personales, ecuador]
 ---
 
-El sábado 26 de diciembre de 2026 atacaron los sistemas del Registro Civil de Ecuador. Cuatro días después hay dos versiones que se contradicen, y ninguna se puede comprobar desde afuera. Aquí ordeno lo que se sabe al 30 de diciembre.
+Cuatro días después del ataque hay dos versiones que se contradicen, y ninguna se puede comprobar desde afuera. Esto es lo que se sabe al 30 de diciembre.
 
 Una aclaración: que el Registro Civil diga algo está confirmado. Que sea cierto es otra cosa, y por eso lo señalo aparte.
 
@@ -40,12 +40,15 @@ Una aclaración: que el Registro Civil diga algo está confirmado. Que sea ciert
 
 - **Confirmado que lo dijo; sin verificar que sea así.** En un [segundo comunicado][rc-28], la entidad descartó que se hayan vulnerado datos personales. Citó un análisis hecho con el Comando de Ciberdefensa de las Fuerzas Armadas ([Primicias][pri-28]).
 - **Confirmado.** El comunicado no explica la metodología ni el alcance completo de ese análisis ([Metro][metro]). Al 30 de diciembre no encontré un informe técnico público.
-- **Confirmado.** El efecto llegó a otras instituciones. El Banco Central suspendió la atención presencial para firma electrónica, y una cooperativa avisó de demoras en trámites que validan identidad ([Primicias][pri-bce]).
 
-### 29 y 30 de diciembre
+### 28 y 29 de diciembre: efecto en otras entidades
+
+- **Confirmado.** El Banco Central suspendió la atención presencial para firma electrónica, y una cooperativa avisó de demoras en trámites que validan identidad ([Primicias][pri-bce]).
+- **Confirmado.** La Agencia Nacional de Tránsito informó que no puede renovar de forma presencial ni emitir por primera vez licencias de conducir, por problemas de conexión con el Registro Civil ([Vistazo][vistazo]).
+
+### 29 y 30 de diciembre: estado actual
 
 - **Sin verificar.** Vecert Analyzer, el mismo monitor privado del caso de mayo, sostiene que el ataque destruyó parte de la infraestructura y de los datos ([El Mercurio][mercurio]).
-- **Confirmado.** La Agencia Nacional de Tránsito informó que no puede renovar de forma presencial ni emitir por primera vez licencias de conducir, por problemas de conexión con el Registro Civil ([Vistazo][vistazo]).
 - **Confirmado.** Al 30 de diciembre no hay fecha para restablecer los servicios ([Extra][extra-tramites]).
 - **Confirmado.** La SPDP dispuso una inspección en sitio para verificar lo ocurrido ([Extra][extra-riesgos]).
 
@@ -57,9 +60,11 @@ Hay dos niveles de afectación, y conviene no confundirlos.
 
 **El segundo no se sabe: los datos.** Si lo que afirma el atacante fuera cierto, afectaría a casi toda persona con cédula. Y son datos que no se pueden cambiar: una contraseña filtrada se reemplaza, una huella o un rostro no.
 
-**Opinión.** El caso muestra cuánto depende el país de un solo sistema. Cuando el Registro Civil se detiene, se detienen también el tránsito, la firma electrónica y parte del sistema financiero. Esa dependencia es un riesgo en sí misma, con o sin filtración.
+**Opinión.** Atacaron al Registro Civil, pero el problema llegó también a quien quería sacar su licencia en la Agencia Nacional de Tránsito o su firma electrónica en el Banco Central. Si tantos trámites dependen de un mismo sistema, las instituciones necesitan una forma segura de seguir atendiendo cuando ese sistema falla.
 
 ## ¿Se puede asegurar que no hubo robo?
+
+**Opinión.** Con lo publicado hasta hoy, no se puede asegurar que no hubo robo de datos. Tampoco se puede asegurar que lo hubo. Este es el resumen:
 
 <figure>
   <picture>
@@ -68,8 +73,6 @@ Hay dos niveles de afectación, y conviene no confundirlos.
   </picture>
   <figcaption>Elaboración propia con comunicados oficiales y prensa. Las cifras son las que afirma el atacante.</figcaption>
 </figure>
-
-**Opinión.** Con lo publicado hasta hoy, no. Y tampoco se puede asegurar lo contrario.
 
 Carlos Cedeño, docente de la Espol, lo explicó bien en [Extra][extra-espol]: entrar a un sistema no implica haber extraído sus bases de datos, y los atacantes a veces exageran. Pero también advirtió que no hallar evidencia no significa que la investigación haya terminado.
 
@@ -91,14 +94,14 @@ Un límite honesto: nada de esto protege un rostro o una huella que ya se hayan 
 
 ## Qué podemos aprender quienes construimos sistemas
 
-**Opinión**, salvo donde indico la fuente.
-
+- **La ciberseguridad tiene que ser parte de la infraestructura del país.** Conviene orientarla a tecnologías y prácticas que permitan protegerla mejor: sistemas actualizados, accesos limitados, auditorías independientes y planes de respuesta que se ensayen. Y deben aplicarse de verdad, sobre todo cuando se manejan datos tan delicados como huellas y rostros.
 - **Parchar a tiempo sigue siendo lo básico.** Federico Cruz, de Fortinet, una empresa que vende servicios de ciberseguridad, dijo a [El Mercurio][mercurio] que, según información preliminar, se habría explotado una falla reportada hace cinco años. **Sin verificar**, pero el patrón es conocido.
 - **Los registros deben vivir fuera del sistema que protegen.** Si un intruso puede borrarlos, no sirven para saber qué pasó.
 - **Los respaldos desconectados acortan la recuperación.** Cuatro días sin servicios sugieren que restaurar no fue sencillo.
 - **Comunicar también es parte de la respuesta.** Un comunicado sin metodología no genera confianza. Una organización de derechos digitales habló de una "cultura de silencio en ciberseguridad" ([El Mercurio][mercurio]).
 - **Menos datos biométricos, menos riesgo.** Lo que no se almacena no se puede filtrar.
 - **Los sistemas dependientes necesitan un plan B.** Si validar identidad depende de un solo proveedor, su caída es la de todos.
+- **Esto es solo el inicio.** Con el avance de la inteligencia artificial, los ataques aumentan en todo el mundo. La empresa de ciberseguridad CrowdStrike calcula que los de grupos que la usan crecieron un 89 % en 2025 ([Infosecurity Magazine][infosecurity]). Ecuador no va a quedarse al margen, así que conviene prepararse desde ahora.
 
 ## Lo que falta saber
 
@@ -132,6 +135,7 @@ Actualizaré este artículo cuando haya respuestas.
 - [Primicias: declaraciones del Superintendente, mayo de 2026][pri-mayo]
 - [Radio Pichincha: el caso de mayo de 2026][rp-mayo]
 - [Primicias: cómo obtener el reporte de crédito][pri-rdc]
+- [Infosecurity Magazine: aumento de los ataques con inteligencia artificial, en inglés][infosecurity]
 
 *Información al 30 de diciembre de 2026. No enlazo el foro, las muestras de datos ni detalles técnicos de la falla, de forma deliberada. No soy abogada y esto no es asesoría legal.*
 
@@ -150,3 +154,4 @@ Actualizaré este artículo cuando haya respuestas.
 [pri-mayo]: https://www.primicias.ec/sociedad/filtracion-registro-civil-ecuador-superintendente-proteccion-datos-122493/
 [rp-mayo]: https://www.radiopichincha.com/millones-datos-personales-ecuatorianos-venta-negacion-oficial-biometrico/
 [pri-rdc]: https://www.primicias.ec/economia/tutorial-score-buro-credito-puntaje-reporte-gratis-superintendencia-bancos-116017/
+[infosecurity]: https://www.infosecurity-magazine.com/news/ai-powered-cyberattacks-up/
