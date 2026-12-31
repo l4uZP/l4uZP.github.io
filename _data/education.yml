@@ -1,0 +1,19 @@
+# Los certificados se citan solo como texto: algunos muestran datos personales.
+degrees:
+  - title: Ingeniería en Informática y Ciencias de la Computación
+    institution: Universidad UTE
+    start: 2017
+    end: 2022
+  - title: Multimedia y Producción Audiovisual
+    institution: Universidad de las Américas (UDLA)
+    start: 2014
+    end: 2016
+
+courses:
+  - title: Programación de Base de Datos Oracle - Lenguaje PL-SQL - Avanzado
+    institution: Centro de e-Learning, UTN Buenos Aires
+    year: 2026
+    hours: 45
+  - title: Introducción al Pentesting
+    institution: Seguridad Digital EC
+    year: 2025

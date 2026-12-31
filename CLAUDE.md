@@ -31,8 +31,13 @@ No hay tests ni linter.
 - `_posts/`: entradas, con nombre `AAAA-MM-DD-titulo.markdown` y front matter. `_config.yml` les asigna el layout `post` y la ruta `/blog/<titulo>/`. `blog.html` las lista en `/blog/`, que aún no está enlazado desde la navegación.
 - `docs/`: documentos personales, ignorados por git y fuera del build. No publicarlos: el CV contiene teléfonos propios y de terceros.
 - `design/`: documento de diseño (`design.md`) y boceto de la portada. Es la referencia visual para implementar el sitio; en git, pero fuera del build.
+<<<<<<< Updated upstream
 - `_layouts/`: `default` (base), `home`, `page` y `post` (entradas).
 - `assets/img/<entrada>/`: gráficos de las entradas, en SVG. Cada uno tiene una versión `-movil`, porque el texto de un SVG se encoge con la imagen.
+=======
+- `_data/`: contenido del sitio (`profile`, `experience`, `education`, `skills`, `projects`, `talks`) y textos de la interfaz (`ui/es.yml`), accesibles como `site.data.*`. Los layouts todavía no lo usan (#7).
+- `_layouts/`: `default` (base), `home` y `page`. Todavía no hay layout para entradas.
+>>>>>>> Stashed changes
 - `_css/main.css`: entrada de Tailwind, con la paleta y los archivos que se escanean (`@source`). Si se añaden carpetas con clases, hay que incluirlas ahí.
 - `assets/css/main.css`: CSS generado, ignorado por git. No editar.
 - `_site/`, `.jekyll-cache/`, `node_modules/`: generados, ignorados por git. No editar.

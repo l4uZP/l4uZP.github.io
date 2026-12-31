@@ -1,0 +1,49 @@
+# Textos de la interfaz en español. Para añadir el inglés: _data/ui/en.yml.
+nav:
+  label: Principal
+  skip: Saltar al contenido
+  blog: Blog
+  projects: Lo que he construido
+  workshops: Talleres
+  about: Sobre mí
+
+life:
+  label: LAURA, escrito con células del juego de la vida
+  play: Dar vida
+  pause: Pausar
+  reset: Recuperar mi nombre
+  generation: Generación
+
+home:
+  blog_title: Blog
+  blog_all: Todos los artículos
+  projects_title: Lo que he construido
+  workshops_title: Talleres
+  workshops_text: >-
+    He dado charlas y talleres sobre seguridad digital y privacidad. Explicar
+    algo a quien no es técnico es la mejor prueba de que lo entiendes.
+  privacy_title: Esta web no te sigue
+  privacy_text: >-
+    Sin cookies, sin analítica y sin recursos de terceros. El código es
+    público, así que puedes comprobarlo.
+
+projects:
+  problem: El problema
+  contribution: Lo que hice
+  learned: Lo que aprendí
+  code: Código
+
+about:
+  experience_title: Trayectoria
+  education_title: Formación
+  courses_title: Cursos
+  skills_title: Con qué trabajo
+  languages_title: Idiomas
+  contact_title: Contacto
+  present: Actualidad
+  hours: horas
+
+not_found:
+  title: Aquí no hay nada
+  text: La página que buscas no existe o ha cambiado de sitio.
+  back: Volver a la portada

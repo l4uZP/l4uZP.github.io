@@ -1,0 +1,18 @@
+# `learning: true` marca lo que se conoce solo a nivel teórico.
+- category: Backend
+  items: ["C#", ".NET", "ASP.NET Core", "Go", "Python", "Java", "PHP", "Laravel"]
+- category: DevOps
+  items: ["Jenkins", "GitLab CI/CD", "GitHub Actions", "Docker", "Ansible", "Bash"]
+- category: Infraestructura
+  items: ["Linux", "Windows Server", "IIS", "Google Cloud", "DigitalOcean"]
+- category: Bases de datos
+  items: ["Oracle (PL/SQL)", "PostgreSQL", "SQL Server", "MongoDB"]
+- category: Frontend y escritorio
+  items: ["Angular", "TypeScript", "JavaScript", "Tailwind CSS", "Bootstrap", "GTK 3"]
+- category: Arquitectura
+  items: ["Clean Architecture", "DDD", "CQRS"]
+- category: Seguridad
+  items: ["Nmap", "Burp Suite", "Wireshark", "Metasploit", "Nessus"]
+- category: Aprendiendo
+  learning: true
+  items: ["Kubernetes", "Terraform", "DevSecOps"]

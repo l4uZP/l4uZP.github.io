@@ -160,5 +160,4 @@ Cada proyecto cuenta el problema, la aportación propia y lo aprendido.
 
 ## Pendiente
 
-- Frase principal. «Construyo sistemas y cuido a quien los usa» es provisional.
-- Textos definitivos y primeros artículos (#6). Los del boceto son ejemplos.
+- Frase principal. «Construyo sistemas y cuido a quien los usa» es provisional; se decide en #22.
