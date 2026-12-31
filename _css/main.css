@@ -50,4 +50,68 @@
   .content a:hover {
     color: var(--accent);
   }
+
+  /* Artículos: texto en una columna estrecha y figuras a todo el ancho. */
+  .prose-post {
+    overflow-wrap: break-word;
+  }
+
+  .prose-post > :not(figure) {
+    max-width: 62ch;
+  }
+
+  .prose-post h2,
+  .prose-post h3 {
+    font-weight: 900;
+    line-height: 1.1;
+    text-wrap: balance;
+  }
+
+  .prose-post h2 {
+    margin-top: 3.5rem;
+    font-size: 2rem;
+  }
+
+  .prose-post h3 {
+    margin-top: 2.25rem;
+    font-size: 1.375rem;
+  }
+
+  .prose-post ul,
+  .prose-post ol {
+    padding-left: 1.5rem;
+  }
+
+  .prose-post ul {
+    list-style: square;
+  }
+
+  .prose-post ol {
+    list-style: decimal;
+  }
+
+  .prose-post li + li {
+    margin-top: 0.5rem;
+  }
+
+  .prose-post figure {
+    margin-block: 2.5rem;
+  }
+
+  /* Los SVG tienen una versión para móvil. No crecen más allá de su tamaño. */
+  .prose-post figure img {
+    width: 100%;
+    max-width: 30rem;
+  }
+
+  @media (min-width: 48rem) {
+    .prose-post figure img {
+      max-width: 100%;
+    }
+  }
+
+  .prose-post figcaption {
+    margin-top: 1rem;
+    font-size: 1rem;
+  }
 }
