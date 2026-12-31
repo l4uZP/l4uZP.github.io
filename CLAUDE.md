@@ -33,6 +33,7 @@ No hay tests ni linter.
 - `design/`: documento de diseño (`design.md`) y boceto de la portada. Es la referencia visual para implementar el sitio; en git, pero fuera del build.
 - `_layouts/`: `default` (base), `home`, `page` y `post` (entradas).
 - `assets/img/<entrada>/`: gráficos de las entradas, en SVG. Cada uno tiene una versión `-movil`, porque el texto de un SVG se encoge con la imagen.
+- `_data/`: contenido del sitio (`profile`, `experience`, `education`, `skills`, `projects`, `talks`) y textos de la interfaz (`ui/es.yml`), accesibles como `site.data.*`. Los layouts todavía no lo usan (#7).
 - `_css/main.css`: entrada de Tailwind, con la paleta y los archivos que se escanean (`@source`). Si se añaden carpetas con clases, hay que incluirlas ahí.
 - `assets/css/main.css`: CSS generado, ignorado por git. No editar.
 - `_site/`, `.jekyll-cache/`, `node_modules/`: generados, ignorados por git. No editar.

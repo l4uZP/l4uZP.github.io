@@ -1,0 +1,25 @@
+# `featured: true` marca el proyecto principal.
+- name: Wahay
+  url: https://wahay.org
+  repo: https://github.com/digitalautonomy/wahay
+  featured: true
+  description: Llamadas grupales descentralizadas y de código abierto, a través de Tor.
+  problem: >-
+    Hablar en grupo por internet suele obligar a confiar en un servidor ajeno.
+    Wahay permite organizar la llamada desde el propio equipo.
+  contribution: >-
+    En equipo, trabajé en el instalador de Windows y su traducción al español,
+    en el tema claro y oscuro que sigue al del sistema, y en que la aplicación
+    espere a que Tor termine antes de borrar sus archivos temporales.
+  learned: >-
+    Cerrar bien un programa importa tanto como arrancarlo: hay que esperar a
+    que cada proceso termine antes de limpiar lo que deja.
+  tags: [Go, GTK, Tor, GitHub Actions]
+
+- name: CoyIM
+  url: https://coy.im
+  repo: https://github.com/coyim/coyim
+  featured: false
+  description: Un cliente de chat seguro y de código abierto.
+  contribution: Ayudé a mantener su integración continua en macOS y Windows.
+  tags: [GitHub Actions, Bash]

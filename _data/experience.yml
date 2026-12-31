@@ -1,0 +1,30 @@
+# Trayectoria resumida, de lo más reciente a lo más antiguo.
+# Fechas en formato "AAAA-MM". Sin `end`, el puesto es el actual.
+- role: Desarrolladora Full Stack
+  company: FIDEVAL
+  start: "2025-10"
+  summary: APIs con ASP.NET Core, aplicaciones con Angular y Oracle, y despliegues automatizados con Jenkins.
+
+- role: Desarrolladora
+  company: Centro de Autonomía Digital
+  start: "2023-07"
+  end: "2025-10"
+  summary: Software libre, integración continua, servidores Linux y talleres de seguridad digital.
+
+- role: Desarrolladora frontend
+  company: Doctorisy
+  start: "2022-10"
+  end: "2023-03"
+  summary: Interfaz de la plataforma con Angular y mejoras de SEO.
+
+- role: Desarrolladora Full Stack
+  company: Kintisoft
+  start: "2022-04"
+  end: "2022-09"
+  summary: Backend con Laravel y Node.js, frontend con Angular y bases de datos PostgreSQL.
+
+- role: Pasante de TI
+  company: Cruz Roja Ecuatoriana
+  start: "2019-12"
+  end: "2020-05"
+  summary: Soporte técnico, redes e inventario de equipos.

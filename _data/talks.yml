@@ -1,0 +1,10 @@
+# Charlas y talleres. `title` es el título de la charla; `topic`, solo el tema.
+- title: Lo que los datos dicen de ti
+  featured: true
+- topic: Gestores de contraseñas
+- topic: Doble factor de autenticación
+- topic: Thunderbird
+- topic: Seguridad en dispositivos móviles
+- topic: Tor
+- topic: Wahay
+- topic: Cuidado físico de servidores
