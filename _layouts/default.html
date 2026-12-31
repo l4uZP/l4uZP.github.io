@@ -11,8 +11,9 @@
   <body class="mx-auto flex min-h-dvh max-w-3xl flex-col bg-bg px-4 text-lg leading-relaxed text-ink">
     <header class="flex flex-wrap items-center justify-between gap-x-6 border-b-2 border-ink py-2">
       <a class="inline-flex min-h-11 items-center font-black hover:text-accent" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
-      <nav aria-label="Principal">
-        <a class="inline-flex min-h-11 items-center hover:text-accent" href="{{ '/about/' | relative_url }}">Sobre mí</a>
+      <nav class="flex flex-wrap gap-x-6" aria-label="{{ site.data.ui.es.nav.label }}">
+        <a class="inline-flex min-h-11 items-center hover:text-accent" href="{{ '/blog/' | relative_url }}">{{ site.data.ui.es.nav.blog }}</a>
+        <a class="inline-flex min-h-11 items-center hover:text-accent" href="{{ '/about/' | relative_url }}">{{ site.data.ui.es.nav.about }}</a>
       </nav>
     </header>
     <main class="flex-1 py-10">
