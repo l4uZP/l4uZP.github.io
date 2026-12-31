@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 589" width="736" height="589" role="img" aria-labelledby="t" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title id="t">Qué está confirmado, qué está sin verificar y qué no se sabe del ataque al Registro Civil</title>
+<style>
+:root{--bg:#eff2f9;--ink:#15203c;--accent:#a32a60}
+@media (prefers-color-scheme:dark){:root{--bg:#10182b;--ink:#e9edf7;--accent:#f4a6c4}}
+.bg{fill:var(--bg)}.ink,text{fill:var(--ink)}.h{font-weight:900}.b{font-weight:700}
+.tc{fill:var(--ink);stroke:var(--ink);stroke-width:2}.lc{fill:var(--bg)}
+.tv{fill:none;stroke:var(--accent);stroke-width:2;stroke-dasharray:5 3}.lv{fill:var(--accent)}
+.tn{fill:none;stroke:var(--ink);stroke-width:2}
+</style>
+<rect width="736" height="589" class="bg"/>
+<rect y="0" width="736" height="4" class="ink"/>
+<text x="0" y="40" class="h" font-size="27">Confirmado</text>
+<rect x="200" y="27" width="10" height="10" class="ink"/>
+<text x="220" y="38" class="" font-size="17">Hubo un ataque el 26 de diciembre de 2026.</text>
+<rect x="200" y="62" width="10" height="10" class="ink"/>
+<text x="220" y="73" class="" font-size="17">Cédulas, pasaportes y Agencia Virtual están suspendidos,</text><text x="220" y="97" class="" font-size="17">sin fecha de regreso.</text>
+<rect x="200" y="121" width="10" height="10" class="ink"/>
+<text x="220" y="132" class="" font-size="17">También afecta a licencias, firma electrónica y trámites</text><text x="220" y="156" class="" font-size="17">que validan identidad.</text>
+<rect x="200" y="180" width="10" height="10" class="ink"/>
+<text x="220" y="191" class="" font-size="17">El Registro Civil dice que no hubo vulneración de datos,</text><text x="220" y="215" class="" font-size="17">pero no explicó la metodología.</text>
+<rect y="247" width="736" height="4" class="ink"/>
+<text x="0" y="287" class="h lv" font-size="27">Sin verificar</text>
+<rect x="201" y="275" width="8" height="8" class="tv" stroke-dasharray="none" style="stroke-dasharray:none"/>
+<text x="220" y="285" class="" font-size="17">Que alguien tenga 16,7 millones de rostros y 166,7</text><text x="220" y="309" class="" font-size="17">millones de registros de huellas.</text>
+<rect x="201" y="334" width="8" height="8" class="tv" stroke-dasharray="none" style="stroke-dasharray:none"/>
+<text x="220" y="344" class="" font-size="17">Que se hayan borrado datos y destruido parte de la</text><text x="220" y="368" class="" font-size="17">infraestructura.</text>
+<rect x="201" y="393" width="8" height="8" class="tv" stroke-dasharray="none" style="stroke-dasharray:none"/>
+<text x="220" y="403" class="" font-size="17">Que se haya explotado una falla reportada hace cinco</text><text x="220" y="427" class="" font-size="17">años.</text>
+<rect y="459" width="736" height="4" class="ink"/>
+<text x="0" y="499" class="h" font-size="27">No se sabe</text>
+<rect x="201" y="487" width="8" height="8" class="tn"/>
+<text x="220" y="497" class="" font-size="17">Si salieron datos personales, y cuáles.</text>
+<rect x="201" y="522" width="8" height="8" class="tn"/>
+<text x="220" y="532" class="" font-size="17">Por dónde entró el atacante y qué sistemas tocó.</text>
+<rect x="201" y="557" width="8" height="8" class="tn"/>
+<text x="220" y="567" class="" font-size="17">Cuándo volverán los servicios.</text>
+</svg>

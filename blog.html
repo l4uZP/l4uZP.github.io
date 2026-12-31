@@ -1,0 +1,20 @@
+---
+layout: default
+title: Blog
+description: Artículos de Laura Zambrano sobre seguridad, privacidad y desarrollo de software.
+permalink: /blog/
+---
+<h1 class="mb-6 text-6xl leading-none font-black">Blog</h1>
+<ul class="border-t-4 border-ink">
+  {% for post in site.posts %}
+  <li class="border-b border-ink py-6">
+    <article>
+      <h2 class="text-3xl leading-tight font-black text-balance"><a class="hover:text-accent" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+      <p class="mt-3 max-w-[62ch]">{{ post.description | escape }}</p>
+      <p class="mt-3 text-base font-semibold">
+        {% include date.html date=post.date %}{% if post.categories.first %} · {{ post.categories.first | capitalize | escape }}{% endif %}
+      </p>
+    </article>
+  </li>
+  {% endfor %}
+</ul>
