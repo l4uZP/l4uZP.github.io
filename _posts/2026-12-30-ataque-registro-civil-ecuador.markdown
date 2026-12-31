@@ -9,14 +9,7 @@ tags: [privacidad, seguridad, datos-personales, ecuador]
 
 El sábado 26 de diciembre de 2026 atacaron los sistemas del Registro Civil de Ecuador. Cuatro días después hay dos versiones que se contradicen, y ninguna se puede comprobar desde afuera. Aquí ordeno lo que se sabe al 30 de diciembre.
 
-Para no mezclar hechos con suposiciones, uso cuatro etiquetas:
-
-- **Confirmado:** lo dice una fuente oficial o lo reportan varios medios.
-- **Sin verificar:** alguien lo afirma, pero nadie independiente lo ha comprobado.
-- **No se sabe:** no hay información pública.
-- **Opinión:** es mi lectura, no un hecho.
-
-Una aclaración: que el Registro Civil diga algo está confirmado. Que sea cierto es otra cosa, y por eso varias de sus afirmaciones llevan las dos etiquetas.
+Una aclaración: que el Registro Civil diga algo está confirmado. Que sea cierto es otra cosa, y por eso lo señalo aparte.
 
 ## Qué pasó, en orden
 
